@@ -10,13 +10,17 @@ namespace slozhenie
     {
         static void Main(string[] args)
         {
-            int a, b, c;
+            int a, b, add, sub;
             Console.WriteLine("A: ");
             a= Convert.ToInt32(Console.ReadLine());
             Console.WriteLine("B: ");
             b= Convert.ToInt32(Console.ReadLine());
-            c = a + b;
-            Console.WriteLine($"Сложение = {c}");
+            add = a + b;
+            Console.WriteLine($"Сложение = {add}");
+            sub = a - b;
+            Console.WriteLine($"Разность = {sub}");
+
+
             Console.ReadKey();
         }
     }

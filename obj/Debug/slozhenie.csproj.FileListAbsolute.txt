@@ -1,0 +1,7 @@
+C:\Users\vikto\source\repos\slozhenie\slozhenie\bin\Debug\slozhenie.exe.config
+C:\Users\vikto\source\repos\slozhenie\slozhenie\bin\Debug\slozhenie.exe
+C:\Users\vikto\source\repos\slozhenie\slozhenie\bin\Debug\slozhenie.pdb
+C:\Users\vikto\source\repos\slozhenie\slozhenie\obj\Debug\slozhenie.csproj.AssemblyReference.cache
+C:\Users\vikto\source\repos\slozhenie\slozhenie\obj\Debug\slozhenie.csproj.CoreCompileInputs.cache
+C:\Users\vikto\source\repos\slozhenie\slozhenie\obj\Debug\slozhenie.exe
+C:\Users\vikto\source\repos\slozhenie\slozhenie\obj\Debug\slozhenie.pdb
