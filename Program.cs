@@ -10,7 +10,7 @@ namespace slozhenie
     {
         static void Main(string[] args)
         {
-            int a, b, add, sub;
+            int a, b, add, sub, sqr;
             Console.WriteLine("A: ");
             a= Convert.ToInt32(Console.ReadLine());
             Console.WriteLine("B: ");
@@ -19,6 +19,10 @@ namespace slozhenie
             Console.WriteLine($"Сложение = {add}");
             sub = a - b;
             Console.WriteLine($"Разность = {sub}");
+            sqr = a*a;
+            Console.WriteLine($"Квадрат = {sqr}");
+
+
 
 
             Console.ReadKey();
